@@ -1,12 +1,12 @@
 {
-    "version": "0.24.6",
+    "version": "0.25.0",
     "description": "An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust: layers, masks, adjustment layers, type, vectors, brushes and real PSD files.",
     "homepage": "https://getartcraft.com/apps/photocraft",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
-            "hash": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb"
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64-portable.zip",
+            "hash": "02b8f66fe19fbb1f60e7d2754c1edd085d89cc8b0b275e1d56b384235621b9e5"
         }
     },
     "bin": "photocraft-cli.exe",
